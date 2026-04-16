@@ -1,51 +1,83 @@
 # 📞 Telecom Customer Churn Predictor
 
-A machine learning application that predicts customer churn for telecom companies using customer data. This project includes data preprocessing, model training, evaluation, and a professional web-based interface for making predictions.
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![Machine Learning](https://img.shields.io/badge/ML-Scikit--Learn-orange)](https://scikit-learn.org/)
+[![Web Framework](https://img.shields.io/badge/Web-Streamlit-red)](https://streamlit.io/)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-## 📊 Project Overview
+A **production-ready machine learning application** that predicts customer churn for telecom companies using advanced data preprocessing, model training, and an intuitive web-based interface. Built with **Python, scikit-learn, and Streamlit**.
 
-**Purpose:** Predict which customers are likely to churn (stop using the service) to enable targeted retention campaigns.
+---
 
-**Business Impact:** Reducing customer churn by 5% can increase profits by 25-95% in competitive service industries.
+## 🎯 Project Overview
 
-### Key Features
-- ✅ Data preprocessing and cleaning
-- ✅ Logistic Regression model with ~81% accuracy
-- ✅ Comprehensive model evaluation metrics
-- ✅ Professional Streamlit web interface
-- ✅ Single customer prediction
-- ✅ Data visualization and insights
-- ✅ Batch prediction capability
+**Purpose:** Predict which customers are likely to churn (stop using the service) to enable targeted retention campaigns and reduce customer loss.
+
+**Business Impact:** 
+- Reducing customer churn by just **5%** can increase profits by **25-95%** in competitive service industries
+- Early identification of at-risk customers enables proactive retention strategies
+- Optimization of marketing budgets and resource allocation
+
+### ✨ Key Features
+
+| Feature | Description |
+|---------|-------------|
+| 🧹 **Data Preprocessing** | Automated cleaning, normalization, and feature engineering |
+| 🤖 **ML Model** | Logistic Regression with ~81% accuracy |
+| 📊 **Evaluation Metrics** | Precision, recall, F1-score, ROC-AUC curves |
+| 💻 **Web Interface** | Professional Streamlit dashboard for predictions |
+| 👤 **Single Prediction** | Make predictions for individual customers |
+| 📈 **Batch Prediction** | Process multiple customers at once |
+| 📉 **Data Visualizations** | Confusion matrix, ROC curves, feature importance |
+| 📓 **EDA Notebook** | Comprehensive exploratory data analysis |
+
+---
 
 ## 📁 Project Structure
 
 ```
 telecom-churn-predictor/
-├── app/
-│   └── app.py                 # Streamlit web application
-├── data/
+│
+├── 📄 README.md                      # Project documentation (this file)
+├── 📄 GETTING_STARTED.md             # Setup and installation guide
+├── 📄 CONTRIBUTING.md                # Contribution guidelines
+├── 📄 LICENSE                        # MIT License
+├── 📋 requirements.txt               # Python dependencies
+│
+├── 📂 app/
+│   └── app.py                        # Streamlit web application (main interface)
+│
+├── 📂 data/
 │   ├── raw/
-│   │   └── telco_churn.csv    # Original dataset (7,043 customers)
+│   │   └── telco_churn.csv           # Original dataset (7,043 customers)
 │   └── processed/
-│       └── clean_data.csv     # Cleaned dataset after preprocessing
-├── src/
-│   ├── data_preprocessing.py  # Data cleaning and feature engineering
-│   ├── train_model.py         # Model training pipeline
-│   └── evaluate_model.py      # Model evaluation and metrics
-├── models/
-│   ├── model.pkl              # Trained logistic regression model
-│   ├── scaler.pkl             # StandardScaler for feature normalization
-│   └── feature_columns.pkl    # Feature column names
-├── visualizations/
-│   ├── confusion_matrix.png   # Model confusion matrix
-│   └── roc_curve.png          # ROC curve
-├── notebooks/
-│   └── churn_analysis.ipynb   # Exploratory data analysis notebook
-├── requirements.txt            # Python dependencies
-├── README.md                   # This file
-└── .streamlit/
-    └── config.toml            # Streamlit configuration
+│       └── clean_data.csv            # Cleaned & preprocessed data
+│
+├── 📂 src/                           # Source code for ML pipeline
+│   ├── data_preprocessing.py         # Data cleaning & feature engineering
+│   ├── train_model.py                # Model training pipeline
+│   └── evaluate_model.py             # Model evaluation & metrics
+│
+├── 📂 models/                        # Trained model artifacts
+│   ├── model.pkl                     # Trained Logistic Regression model
+│   ├── scaler.pkl                    # Feature standardization scaler
+│   └── feature_columns.pkl           # Feature column names
+│
+├── 📂 visualizations/                # Generated plots and charts
+│   ├── confusion_matrix.png          # Model confusion matrix visualization
+│   └── roc_curve.png                 # ROC-AUC curve
+│
+├── 📂 notebooks/                     # Jupyter notebooks
+│   └── churn_analysis.ipynb          # Exploratory Data Analysis (EDA)
+│
+├── 📂 sql/                           # Database queries
+│   └── queries.sql                   # SQL queries for data extraction
+│
+└── 📂 .streamlit/
+    └── config.toml                   # Streamlit configuration
 ```
+
+---
 
 ## 🚀 Quick Start
 
